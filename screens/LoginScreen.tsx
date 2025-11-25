@@ -33,7 +33,7 @@ const LoginScreen: React.FC<LoginScreenProps> = ({ onLoginSuccess }) => {
   return (
     <div className="min-h-screen flex items-center justify-center bg-slate-900 font-sans">
       <div className="max-w-md w-full bg-slate-800 p-8 border border-slate-700 shadow-lg">
-        <h2 className="text-2xl font-bold text-center text-slate-200 mb-6">Acessar Sistema</h2>
+        <h2 className="text-2xl font-bold text-center text-slate-200 mb-6">Sistema Ferro Velho - Versão 2.0</h2>
         <form onSubmit={handleLogin}>
           <div className="space-y-4">
             <Input
